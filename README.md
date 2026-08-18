@@ -1,3 +1,5 @@
+
+
 # Hiss
 =============================================================================
 Gossip with Python on Twisted
@@ -22,7 +24,7 @@ Hiss also offers a choice of network topologies, as well as the ability to defin
 Hiss is very much a work in progress and is only past the "floor demo" stage. Fork requests are appreciated!
 
 ## Dependencies
-### Requried Python Packages:
+### Required Python Packages:
 
 - twisted (for network infrastructure)
 - boto (for Amazon Web Services)
